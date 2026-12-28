@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.manbw",
+    "sha256_cert_fingerprints": [
+      "50:F4:3C:08:5D:AF:83:4E:19:23:18:A9:49:67:40:8F:1A:A7:5D:C1:16:14:E3:FD:0B:86:EA:FC:C1:7B:21:4F"
+    ]
+  }
+}]
